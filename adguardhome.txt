@@ -55,7 +55,9 @@
 ||devc.zztfly.com^$important
 ||push-ads-cn.heytapmobi.com^
 ||wifi.12306.cn^$important
-||srflx.douyucdn.cn^
+||srflx.douyucdn.cn^$important
+||sta-op.douyucdn.cn^$important
+||mountaintoys.cn^$important
 
 ! ------------------------------------------------------------
 ! 6. Exact-host block
