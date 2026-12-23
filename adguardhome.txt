@@ -57,7 +57,7 @@
 ||wifi.12306.cn^$important
 ||srflx.douyucdn.cn^$important
 ||sta-op.douyucdn.cn^$important
-||mountaintoys.cn^$important
+! ||mountaintoys.cn^$important
 
 ! ------------------------------------------------------------
 ! 6. Exact-host block
